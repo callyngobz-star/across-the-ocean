@@ -1,0 +1,199 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,400&family=Inter:wght@300;400;500&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: #0f050a;
+  color: #fce4ec;
+  overflow-x: hidden;
+}
+
+/* ---------- PASSWORD SCREEN ---------- */
+#password-screen {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: 
+    linear-gradient(rgba(15, 5, 10, 0.85), rgba(25, 5, 15, 0.9)),
+    url('../images/treasurechest.jpg');
+  background-size: cover;
+  background-position: center;
+  padding: 2rem;
+}
+
+.password-box {
+  max-width: 520px;
+  text-align: center;
+}
+
+.quote {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.55rem;
+  font-style: italic;
+  line-height: 1.7;
+  color: #fecdd3;
+  margin-bottom: 2.5rem;
+  text-shadow: 0 0 20px rgba(225, 29, 72, 0.4);
+}
+
+#password-input {
+  width: 100%;
+  padding: 1rem 1.2rem;
+  font-size: 1.15rem;
+  border: 1px solid rgba(225, 29, 72, 0.5);
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.45);
+  color: #fecdd3;
+  outline: none;
+  margin-bottom: 1rem;
+  text-align: center;
+  letter-spacing: 0.08em;
+}
+
+#password-input:focus {
+  border-color: #e11d48;
+  box-shadow: 0 0 18px rgba(225, 29, 72, 0.4);
+}
+
+.error {
+  color: #fb7185;
+  font-size: 0.95rem;
+  min-height: 1.4rem;
+  margin-bottom: 1rem;
+}
+
+/* ---------- UNLOCK TRANSITION ---------- */
+.unlock-transition {
+  position: fixed;
+  inset: 0;
+  background: #0f050a;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.unlock-flash {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle, rgba(225, 29, 72, 0.45) 0%, transparent 70%);
+  animation: flash 1.4s ease-out forwards;
+}
+
+.unlock-text {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+  color: #fecdd3;
+  letter-spacing: 0.15em;
+  text-shadow: 0 0 25px rgba(225, 29, 72, 0.8);
+  opacity: 0;
+  animation: fadeInText 1.2s ease 0.3s forwards;
+  z-index: 2;
+}
+
+@keyframes flash {
+  0% { opacity: 0; transform: scale(0.5); }
+  40% { opacity: 1; }
+  100% { opacity: 0; transform: scale(1.4); }
+}
+
+@keyframes fadeInText {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------- GAME SCREEN ---------- */
+#game-screen {
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1.25rem;
+  transition: background-image 1s ease;
+}
+
+.game-content {
+  max-width: 640px;
+  width: 100%;
+  text-align: center;
+}
+
+.narration {
+  min-height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 2.5rem;
+}
+
+.narration-text {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.3rem;
+  line-height: 1.75;
+  color: #fce4ec;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.7);
+  opacity: 0;
+  transition: opacity 0.6s ease;
+}
+
+.narration-text.visible {
+  opacity: 1;
+}
+
+/* Choices */
+.choices {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  margin-top: 1rem;
+}
+
+.choice-btn {
+  background: rgba(225, 29, 72, 0.12);
+  border: 1px solid rgba(225, 29, 72, 0.45);
+  color: #fecdd3;
+  padding: 1rem 1.5rem;
+  font-size: 1.05rem;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: 'Playfair Display', serif;
+}
+
+.choice-btn:hover {
+  background: rgba(225, 29, 72, 0.25);
+  border-color: #e11d48;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
+}
+
+/* Dark Button */
+.dark-btn {
+  background: transparent;
+  color: #fecdd3;
+  border: 2px solid #e11d48;
+  padding: 0.95rem 2.6rem;
+  font-size: 1.05rem;
+  font-weight: 500;
+  border-radius: 9999px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  letter-spacing: 0.05em;
+  box-shadow: 0 0 18px rgba(225, 29, 72, 0.35);
+}
+
+.dark-btn:hover {
+  background: rgba(225, 29, 72, 0.15);
+  box-shadow: 0 0 28px rgba(225, 29, 72, 0.55);
+  transform: translateY(-2px);
+  color: #fff;
+}
+
+.hidden {
+  display: none !important;
+}

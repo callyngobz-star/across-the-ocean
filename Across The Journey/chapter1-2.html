@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chapter 1.2 – Field of Calmness</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/chapter1-2.css" />
+</head>
+<body>
+
+  <!-- PASSWORD SCREEN -->
+  <section id="password-screen">
+    <div class="password-box">
+      <p class="quote">“The flower that has my heart, isn’t a Rose. It’s softer, fuller and dressed in the gentlest shade of pink”</p>
+      <input type="text" id="password-input" placeholder="Enter the flower..." autocomplete="off" />
+      <p id="password-error" class="error"></p>
+      <button id="password-btn" class="peony-btn">Open the door</button>
+    </div>
+  </section>
+
+  <!-- DOOR TRANSITION -->
+  <div id="door-transition" class="door-transition hidden">
+    <div class="door-left"></div>
+    <div class="door-right"></div>
+  </div>
+
+  <!-- FIELD OF CALMNESS -->
+  <section id="field-screen" class="hidden">
+    <div class="field-content">
+      <div id="narration" class="narration">
+        <p id="narration-text" class="narration-text"></p>
+      </div>
+
+      <div id="choices" class="choices hidden">
+        <button class="choice-btn" data-choice="1">Lay on the ground and enjoy the moment</button>
+        <button class="choice-btn" data-choice="2">Find the water source</button>
+      </div>
+
+      <button id="next-btn" class="peony-btn hidden">Continue</button>
+    </div>
+  </section>
+
+  <!-- GALLERY SCREEN (Choice 2) -->
+  <section id="gallery-screen" class="hidden">
+    <h2 class="gallery-title">Here are a few of the places I've been</h2>
+    
+    <div class="gallery">
+      <button id="prev-btn" class="arrow-btn">‹</button>
+      <img id="gallery-image" src="" alt="Waterfall" />
+      <button id="next-img-btn" class="arrow-btn">›</button>
+    </div>
+
+    <p id="image-counter" class="image-counter"></p>
+    <button id="back-to-field" class="peony-btn">Return to the Field</button>
+  </section>
+
+  <!-- Audio -->
+  <audio id="bg-music" loop>
+    <source src="music/calm.mp3" type="audio/mpeg">
+  </audio>
+  <audio id="door-sound">
+    <source src="sounds/doorcreak.wav" type="audio/wav">
+  </audio>
+
+  <script src="js/chapter1-2.js"></script>
+</body>
+</html>

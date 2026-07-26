@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chapter 1 – Across The Ocean</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/chapter1.css" />
+</head>
+<body class="chapter-body">
+
+  <div class="chapter-container">
+    <!-- Narration -->
+    <div id="narration" class="narration">
+      <p id="narration-text" class="narration-text"></p>
+    </div>
+
+    <!-- Wish Input -->
+    <div id="wish-box" class="wish-box hidden">
+      <label for="wish-input">If you could make one wish, just one, what would it be?</label>
+      <textarea id="wish-input" placeholder="Type your wish here..." rows="3"></textarea>
+      <button id="submit-wish" class="primary-btn">Make this wish</button>
+      <p id="wish-status" class="wish-status"></p>
+    </div>
+
+    <!-- Buttons -->
+    <button id="next-btn" class="next-btn hidden">Continue</button>
+    <button id="begin-btn" class="primary-btn hidden">Begin the adventure</button>
+  </div>
+
+  <script src="js/chapter1.js"></script>
+</body>
+</html>

@@ -1,0 +1,252 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: #1a1220;
+  color: #f8e8f0;
+  overflow-x: hidden;
+}
+
+/* ---------- PASSWORD SCREEN ---------- */
+#password-screen {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(ellipse at center, #2a1b33 0%, #1a1220 70%);
+  padding: 2rem;
+}
+
+.password-box {
+  max-width: 520px;
+  text-align: center;
+}
+
+.quote {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.6rem;
+  font-style: italic;
+  line-height: 1.6;
+  color: #f5d0e8;
+  margin-bottom: 2.5rem;
+  text-shadow: 0 0 20px rgba(232, 121, 184, 0.3);
+}
+
+#password-input {
+  width: 100%;
+  padding: 1rem 1.2rem;
+  font-size: 1.1rem;
+  border: 1px solid rgba(232, 121, 184, 0.4);
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.3);
+  color: #f8e8f0;
+  outline: none;
+  margin-bottom: 1rem;
+  text-align: center;
+  font-family: 'Cormorant Garamond', serif;
+  letter-spacing: 0.05em;
+}
+
+#password-input:focus {
+  border-color: #e879b8;
+  box-shadow: 0 0 15px rgba(232, 121, 184, 0.3);
+}
+
+.error {
+  color: #f9a8d4;
+  font-size: 0.9rem;
+  min-height: 1.3rem;
+  margin-bottom: 1rem;
+}
+
+/* ---------- DOOR TRANSITION ---------- */
+.door-transition {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  pointer-events: none;
+}
+
+.door-left,
+.door-right {
+  width: 50%;
+  height: 100%;
+  background: #1a1220;
+  transition: transform 1.8s cubic-bezier(0.6, 0.05, 0.1, 1);
+}
+
+.door-left {
+  transform-origin: left;
+}
+
+.door-right {
+  transform-origin: right;
+}
+
+.door-transition.open .door-left {
+  transform: translateX(-100%);
+}
+
+.door-transition.open .door-right {
+  transform: translateX(100%);
+}
+
+/* ---------- FIELD SCREEN ---------- */
+#field-screen {
+  min-height: 100vh;
+  background: 
+    linear-gradient(rgba(20, 12, 25, 0.55), rgba(20, 12, 25, 0.65)),
+    url('../images/field.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1.25rem;
+}
+
+.field-content {
+  max-width: 600px;
+  width: 100%;
+  text-align: center;
+}
+
+.narration {
+  min-height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 2.5rem;
+}
+
+.narration-text {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.35rem;
+  line-height: 1.75;
+  color: #fdf2f8;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+  opacity: 0;
+  transition: opacity 0.7s ease;
+}
+
+.narration-text.visible {
+  opacity: 1;
+}
+
+/* Choices */
+.choices {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.choice-btn {
+  background: rgba(255, 240, 245, 0.12);
+  border: 1px solid rgba(244, 180, 210, 0.4);
+  color: #fdf2f8;
+  padding: 1rem 1.5rem;
+  font-size: 1.05rem;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: 'Cormorant Garamond', serif;
+  letter-spacing: 0.02em;
+}
+
+.choice-btn:hover {
+  background: rgba(244, 180, 210, 0.2);
+  border-color: #f9a8d4;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* ---------- GALLERY ---------- */
+#gallery-screen {
+  min-height: 100vh;
+  background: #1a1220;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1.25rem;
+  text-align: center;
+}
+
+.gallery-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.8rem;
+  font-weight: 500;
+  color: #f9a8d4;
+  margin-bottom: 2rem;
+  letter-spacing: 0.03em;
+}
+
+.gallery {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  margin-bottom: 1.25rem;
+  max-width: 900px;
+  width: 100%;
+}
+
+#gallery-image {
+  max-width: 100%;
+  max-height: 60vh;
+  border-radius: 12px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
+  object-fit: contain;
+}
+
+.arrow-btn {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(244, 180, 210, 0.3);
+  color: #f9a8d4;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  font-size: 1.8rem;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  flex-shrink: 0;
+}
+
+.arrow-btn:hover {
+  background: rgba(244, 180, 210, 0.15);
+  transform: scale(1.08);
+}
+
+.image-counter {
+  color: #d4a5c0;
+  font-size: 0.95rem;
+  margin-bottom: 2rem;
+}
+
+/* ---------- SHARED BUTTON ---------- */
+.peony-btn {
+  background: linear-gradient(135deg, #e879b8, #f9a8d4);
+  color: #1a1220;
+  border: none;
+  padding: 0.95rem 2.4rem;
+  font-size: 1rem;
+  font-weight: 500;
+  border-radius: 9999px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  letter-spacing: 0.04em;
+  box-shadow: 0 6px 20px rgba(232, 121, 184, 0.3);
+}
+
+.peony-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 28px rgba(232, 121, 184, 0.45);
+  filter: brightness(1.05);
+}
+
+.hidden {
+  display: none !important;
+}

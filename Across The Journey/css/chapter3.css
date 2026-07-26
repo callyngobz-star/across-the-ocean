@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&display=swap');
+
+.chapter3-body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1.25rem;
+  color: #fff1f2;
+  background: 
+    linear-gradient(rgba(30, 15, 25, 0.65), rgba(30, 15, 25, 0.75)),
+    url('../images/hillcity.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.chapter-container {
+  max-width: 600px;
+  width: 100%;
+  text-align: center;
+}
+
+/* Narration */
+.narration {
+  min-height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 2.5rem;
+}
+
+.narration-text {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.45rem;
+  line-height: 1.8;
+  font-weight: 400;
+  color: #fff1f2;
+  text-shadow: 0 2px 15px rgba(0, 0, 0, 0.5);
+  opacity: 0;
+  transition: opacity 0.7s ease;
+}
+
+.narration-text.visible {
+  opacity: 1;
+}
+
+/* Soft romantic button */
+.soft-btn {
+  background: transparent;
+  color: #fecdd3;
+  border: 2px solid #f9a8d4;
+  padding: 0.95rem 2.6rem;
+  font-size: 1.1rem;
+  font-weight: 500;
+  border-radius: 9999px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  letter-spacing: 0.04em;
+  box-shadow: 0 0 18px rgba(249, 168, 212, 0.3);
+}
+
+.soft-btn:hover {
+  background: rgba(249, 168, 212, 0.15);
+  box-shadow: 0 0 28px rgba(249, 168, 212, 0.5);
+  transform: translateY(-2px);
+  color: #fff;
+}
+
+.hidden {
+  display: none !important;
+}

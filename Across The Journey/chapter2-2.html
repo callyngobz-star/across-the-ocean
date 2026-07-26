@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chapter 2.2 – Treasure Hunt</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/chapter2-2.css" />
+</head>
+<body>
+
+  <!-- PASSWORD SCREEN -->
+  <section id="password-screen">
+    <div class="password-box">
+      <p class="quote">
+        “The vines climb,<br>
+        The seasons turn,<br>
+        The hands move onward,<br>
+        Yet none race to arrive”
+      </p>
+      <input type="text" id="password-input" placeholder="Enter the word..." autocomplete="off" />
+      <p id="password-error" class="error"></p>
+      <button id="password-btn" class="dark-btn">Unlock</button>
+    </div>
+  </section>
+
+  <!-- UNLOCK TRANSITION -->
+  <div id="unlock-transition" class="unlock-transition hidden">
+    <div class="unlock-flash"></div>
+    <p class="unlock-text">CHEST LOCATION UNLOCKED</p>
+  </div>
+
+  <!-- MAIN GAME SCREEN -->
+  <section id="game-screen" class="hidden">
+    <div class="game-content">
+      <div id="narration" class="narration">
+        <p id="narration-text" class="narration-text"></p>
+      </div>
+
+      <div id="choices" class="choices hidden"></div>
+
+      <button id="next-btn" class="dark-btn hidden">Continue</button>
+    </div>
+  </section>
+
+  <!-- Audio -->
+  <audio id="bg-music" loop>
+    <source src="music/adventure.mp3" type="audio/mpeg">
+  </audio>
+  <audio id="unlock-sound">
+    <source src="sounds/unlocked.wav" type="audio/wav">
+  </audio>
+
+  <script src="js/chapter2-2.js"></script>
+</body>
+</html>

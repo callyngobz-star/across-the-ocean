@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chapter 3.2 – Waiting For You</title>
+  <link rel="stylesheet" href="css/chapter3-2.css" />
+</head>
+<body>
+
+  <!-- PASSWORD SCREEN -->
+  <section id="password-screen">
+    <div class="password-box">
+      <p class="quote">
+        “The worlds never collide.<br>
+        They cannot be held.<br>
+        They cannot be followed.<br>
+        Yet though I cannot stand upon them,<br>
+        I will wait for you where the earth reaches for the sky.”
+      </p>
+      <input type="text" id="password-input" placeholder="Enter the word..." autocomplete="off" />
+      <p id="password-error" class="error"></p>
+      <button id="password-btn" class="soft-btn">Open the letter</button>
+    </div>
+  </section>
+
+  <!-- Simple transition overlay -->
+<div id="transition" class="transition hidden"></div>
+
+  <!-- LETTER SCREEN -->
+  <section id="letter-screen" class="hidden">
+    <div class="letter-paper">
+      <div id="letter-content"></div>
+      <div style="text-align: center;">
+        <button id="finish-btn" class="soft-btn">Close the letter</button>
+      </div>
+    </div>
+  </section>
+
+  
+ <audio id="bg-music" loop>
+  <source src="music/love.mp3" type="audio/mpeg">
+</audio>
+
+  <script src="js/chapter3-2.js"></script>
+</body>
