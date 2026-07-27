@@ -1,4 +1,4 @@
-// Chapter 2 – Intro (Treasure Hunt)
+// Chapter 2 – Intro (Clean version)
 
 const lines = [
   "Welcome back, Adventurer.",
@@ -39,6 +39,7 @@ function showLine() {
     currentLine++;
 
     if (currentLine === lines.length) {
+      // Last line → show "I'm ready" button
       nextBtn.classList.add('hidden');
       beginBtn.classList.remove('hidden');
     } else {
@@ -47,13 +48,26 @@ function showLine() {
   }, 250);
 }
 
-// Start music and first line
+// Start when page loads
 window.addEventListener('DOMContentLoaded', () => {
-  bgMusic.volume = 0.4;
-  bgMusic.play().catch(() => {});
+  // Play music
+  if (bgMusic) {
+    bgMusic.volume = 0.4;
+    bgMusic.play().catch(() => {});
+  }
+
+  // Show first line
   showLine();
 });
 
-beginBtn.addEventListener('click', () => {
-  window.location.href = "chapter2-2.html";
-});
+// Continue button
+if (nextBtn) {
+  nextBtn.addEventListener('click', showLine);
+}
+
+// Begin button
+if (beginBtn) {
+  beginBtn.addEventListener('click', () => {
+    window.location.href = "chapter2-2.html";
+  });
+}
